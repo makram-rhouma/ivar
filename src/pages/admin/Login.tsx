@@ -1,7 +1,7 @@
 import type { Session } from '@supabase/supabase-js';
 import { useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router';
-import { Loader2, Lock, Mail } from 'lucide-react';
+import { ArrowLeft, Loader2, Lock, Mail } from 'lucide-react';
 import { LogoMark } from '../../components/Logo';
 import { supabase } from '../../lib/supabase';
 import { useAdminUI } from './ui';
@@ -16,6 +16,9 @@ function Card({ title, sub, children }: { title: string; sub: string; children: 
         <p className="mt-1 text-sm text-soft">{sub}</p>
         {children}
       </div>
+      <a href="/" className="absolute start-4 top-4 inline-flex min-h-11 items-center gap-2 rounded-full bg-white/5 px-4 text-sm text-soft hover:text-lime" style={{ marginTop: 'env(safe-area-inset-top)' }}>
+        <ArrowLeft className="h-4 w-4" />Back to website
+      </a>
     </div>
   );
 }

@@ -2,7 +2,7 @@ import type { Session } from '@supabase/supabase-js';
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router';
-import { ExternalLink, Eye, LogOut, Menu, ShieldAlert, X } from 'lucide-react';
+import { ArrowLeft, ExternalLink, Eye, LogOut, Menu, ShieldAlert, X } from 'lucide-react';
 import { LogoMark } from '../../components/Logo';
 import { supabase } from '../../lib/supabase';
 import Account from './Account';
@@ -109,7 +109,12 @@ function Shell({ email }: { email: string }) {
 }
 
 function Center({ children }: { children: React.ReactNode }) {
-  return <div className="grid min-h-screen place-items-center p-5"><div className="w-full max-w-sm text-center">{children}</div></div>;
+  return (
+    <div className="relative grid min-h-screen place-items-center p-5">
+      <a href="/" className="absolute start-4 top-4 inline-flex min-h-11 items-center gap-2 rounded-full bg-white/5 px-4 text-sm text-soft hover:text-lime"><ArrowLeft className="h-4 w-4" />Back to website</a>
+      <div className="w-full max-w-sm text-center">{children}</div>
+    </div>
+  );
 }
 
 export default function AdminApp() {

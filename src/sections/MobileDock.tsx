@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useState } from 'react';
-import { Award, Briefcase, Dumbbell, Home, Images, Languages, LayoutGrid, Mail, Sparkles, User, X } from 'lucide-react';
+import { ArrowRight, Award, Briefcase, Dumbbell, Home, Images, Languages, LayoutGrid, LockKeyhole, Mail, Sparkles, User, X } from 'lucide-react';
 import { useLang } from '../i18n/LanguageContext';
 import type { UIKey } from '../i18n/ui';
 
@@ -94,6 +94,15 @@ export function MobileDock({ active }: { active: string }) {
                   <span className={`rounded-full px-3 py-1.5 ${lang === 'ar' ? 'bg-lime text-ink' : 'text-soft'}`}>عربي</span>
                 </span>
               </button>
+              <motion.a href="/admin" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.35 }}
+                className="group relative mt-3 flex min-h-16 items-center gap-3 overflow-hidden rounded-2xl border border-lime/25 bg-gradient-to-r from-lime/15 via-lime/5 to-transparent px-4 transition active:scale-[0.98] rtl:bg-gradient-to-l">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-lime text-ink shadow-[0_8px_24px_-8px] shadow-lime"><LockKeyhole className="h-5 w-5" /></span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-display text-sm font-semibold">{t('admin_login')}</span>
+                  <span className="block truncate text-xs text-soft">{t('admin_hint')}</span>
+                </span>
+                <ArrowRight className="h-5 w-5 text-lime transition group-active:translate-x-1 rtl:-scale-x-100" />
+              </motion.a>
             </motion.div>
           </>
         )}

@@ -1,7 +1,7 @@
 // Fixed interface strings. Editable content lives in Supabase as {en, ar} objects.
 const en = {
   nav_home: 'Home', nav_about: 'About', nav_coaching: 'Coaching', nav_experience: 'Experience',
-  nav_certifications: 'Certifications', nav_skills: 'Skills', nav_gallery: 'Gallery', nav_contact: 'Contact', nav_more: 'More', dock_certs: 'Credentials',
+  nav_certifications: 'Certifications', nav_skills: 'Skills', nav_gallery: 'Gallery', nav_contact: 'Contact', nav_more: 'More', dock_certs: 'Credentials', admin_login: 'Admin login', admin_hint: 'Manage portfolio content',
   contact_me: 'Contact Me', explore: 'Explore My Experience', menu: 'Menu', close: 'Close', language: 'Language', switch_lang: 'العربية',
   snapshot: 'Professional Snapshot',
   services_eyebrow: 'Professional Services', services_title: 'Coaching Services',
@@ -28,7 +28,7 @@ const en = {
 type Dict = typeof en;
 const ar: Dict = {
   nav_home: 'الرئيسية', nav_about: 'نبذة', nav_coaching: 'التدريب', nav_experience: 'الخبرة',
-  nav_certifications: 'الشهادات', nav_skills: 'المهارات', nav_gallery: 'المعرض', nav_contact: 'تواصل', nav_more: 'المزيد', dock_certs: 'الشهادات',
+  nav_certifications: 'الشهادات', nav_skills: 'المهارات', nav_gallery: 'المعرض', nav_contact: 'تواصل', nav_more: 'المزيد', dock_certs: 'الشهادات', admin_login: 'دخول المشرف', admin_hint: 'إدارة محتوى الموقع',
   contact_me: 'تواصل معي', explore: 'اكتشف خبرتي', menu: 'القائمة', close: 'إغلاق', language: 'اللغة', switch_lang: 'English',
   snapshot: 'لمحة مهنية',
   services_eyebrow: 'خدمات احترافية', services_title: 'خدمات التدريب',
