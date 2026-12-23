@@ -2,6 +2,7 @@ import { motion } from 'motion/react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useParams } from 'react-router';
 import { ArrowDown, ArrowUp, Eye, EyeOff, Loader2, Pencil, Plus, Search, Trash2 } from 'lucide-react';
+import { useT } from './i18n';
 import { supabase } from '../../lib/supabase';
 import { removeFiles } from '../../lib/storage';
 import { FieldInput, mediaUrls, prepare } from './fields';
@@ -16,6 +17,7 @@ export default function CrudPage() {
   const { table = '' } = useParams();
   const cfg = TABLES.find((t) => t.table === table);
   const { toast, confirm } = useAdminUI();
+  const { t } = useT();
   const [rows, setRows] = useState<Row[] | null>(null);
   const [filter, setFilter] = useState<'all' | 'published' | 'draft'>('all');
   const [q, setQ] = useState('');
@@ -35,7 +37,7 @@ export default function CrudPage() {
     (filter === 'all' || (filter === 'published') === r.is_published) &&
     (!q || JSON.stringify(r).toLowerCase().includes(q.toLowerCase()))), [rows, filter, q]);
 
-  if (!cfg) return <p className="text-soft">Unknown section.</p>;
+  if (!cfg) return <p className="text-soft">{t('Unknown section.')}</p>;
   const original = rows?.find((r) => r.id === editing?.id);
 
   function openNew() {
@@ -48,7 +50,7 @@ export default function CrudPage() {
   }
   async function save() {
     if (!editing) return;
-    const { data, error: invalid } = prepare(cfg!.fields, editing);
+    const { data, error: invalid } = prepare(cfg!.fields, editing, t);
     if (invalid) { toast(invalid, 'error'); return; }
     setSaving(true);
     const payload = Object.fromEntries(Object.entries(data).filter(([k]) => !SYSTEM.includes(k)));
@@ -59,20 +61,20 @@ export default function CrudPage() {
     const stale = [...uploaded, ...(original ? mediaUrls(cfg!.fields, original) : [])].filter((u) => !kept.includes(u));
     await removeFiles(stale);
     setUploaded([]); setEditing(null);
-    toast(isNew ? 'Created.' : 'Saved.');
+    toast(t(isNew ? 'Created.' : 'Saved.'));
     load();
   }
   async function remove(r: Row) {
-    if (!(await confirm({ title: 'Delete this item?', body: `“${en(r[cfg!.titleKey]) || 'Untitled'}” and its uploaded files will be permanently removed.`, confirm: 'Delete', danger: true }))) return;
+    if (!(await confirm({ title: t('Delete this item?'), body: t('“{title}” and its uploaded files will be permanently removed.', { title: en(r[cfg!.titleKey]) || t('Untitled') }), confirm: t('Delete'), danger: true }))) return;
     const { error } = await supabase!.from(table).delete().eq('id', r.id);
     if (error) { toast(error.message, 'error'); return; }
     await removeFiles(mediaUrls(cfg!.fields, r));
-    toast('Deleted.');
+    toast(t('Deleted.'));
     load();
   }
   async function togglePublish(r: Row) {
     const { error } = await supabase!.from(table).update({ is_published: !r.is_published }).eq('id', r.id);
-    if (error) toast(error.message, 'error'); else { toast(r.is_published ? 'Unpublished.' : 'Published.'); load(); }
+    if (error) toast(error.message, 'error'); else { toast(t(r.is_published ? 'Unpublished.' : 'Published.')); load(); }
   }
   async function move(r: Row, dir: -1 | 1) {
     const list = [...(rows ?? [])];
@@ -89,24 +91,24 @@ export default function CrudPage() {
   return (
     <div>
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-soft">{rows ? `${rows.length} item${rows.length === 1 ? '' : 's'} · drafts are hidden from the public site` : 'Loading…'}</p>
+        <p className="text-sm text-soft">{rows ? t('{n} items · drafts are hidden from the public site', { n: rows.length }) : t('Loading…')}</p>
         <div className="flex gap-2">
-          <a href={`/?preview=1#${cfg.section}`} target="_blank" className="btn-ghost min-h-11 flex-1 px-4 sm:flex-none"><Eye className="h-4 w-4" />Preview</a>
-          <button onClick={openNew} className="btn-lime min-h-11 flex-1 px-4 sm:flex-none"><Plus className="h-4 w-4" />Add new</button>
+          <a href={`/?preview=1#${cfg.section}`} target="_blank" className="btn-ghost min-h-11 flex-1 px-4 sm:flex-none"><Eye className="h-4 w-4" />{t('Preview')}</a>
+          <button onClick={openNew} className="btn-lime min-h-11 flex-1 px-4 sm:flex-none"><Plus className="h-4 w-4" />{t('Add new')}</button>
         </div>
       </div>
       <div className="mt-4 flex flex-col gap-2 sm:flex-row">
         <div className="relative flex-1"><Search className="pointer-events-none absolute start-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-soft" />
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search…" aria-label="Search" className="field ps-10" /></div>
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('Search…')} aria-label={t('Search')} className="field ps-10" /></div>
         <div className="grid grid-cols-3 rounded-xl bg-white/5 p-1 text-sm">
           {(['all', 'published', 'draft'] as const).map((f) => (
-            <button key={f} onClick={() => setFilter(f)} className={`min-h-10 rounded-lg px-3 capitalize ${filter === f ? 'bg-lime font-semibold text-ink' : 'text-soft'}`}>{f}</button>
+            <button key={f} onClick={() => setFilter(f)} className={`min-h-10 rounded-lg px-3 capitalize ${filter === f ? 'bg-lime font-semibold text-ink' : 'text-soft'}`}>{t(f)}</button>
           ))}
         </div>
       </div>
 
       {!rows ? <div className="mt-10 grid place-items-center"><Loader2 className="h-6 w-6 animate-spin text-lime" /></div> : (
-        <ul className="mt-5 grid gap-3">
+        <ul className="mt-5 grid grid-cols-1 gap-3">
           {shown.map((r) => {
             const pos = rows.findIndex((x) => x.id === r.id);
             const img = cfg.imageKey ? String(r[cfg.imageKey] ?? '') : '';
@@ -115,27 +117,27 @@ export default function CrudPage() {
                 <div className="flex min-w-0 flex-1 items-center gap-3">
                   {cfg.imageKey && <div className="h-16 w-20 shrink-0 overflow-hidden rounded-xl bg-white/5">{img && !/\.(mp4|webm)/i.test(img) && <img src={img.includes('images.unsplash.com') ? `${img}&w=200` : img} alt="" className="h-full w-full object-cover" loading="lazy" />}</div>}
                   <div className="min-w-0">
-                    <p className="truncate font-medium">{en(r[cfg.titleKey]) || <span className="text-soft">Untitled</span>}</p>
+                    <p className="truncate font-medium">{en(r[cfg.titleKey]) || <span className="text-soft">{t('Untitled')}</span>}</p>
                     {cfg.subtitle && <p className="truncate text-xs text-soft">{cfg.subtitle(r)}</p>}
-                    <div className="mt-1.5"><Badge on={r.is_published}>{r.is_published ? 'Published' : 'Draft'}</Badge></div>
+                    <div className="mt-1.5"><Badge on={r.is_published}>{t(r.is_published ? 'Published' : 'Draft')}</Badge></div>
                   </div>
                 </div>
                 <div className="grid grid-cols-5 gap-1.5 sm:flex">
-                  <button onClick={() => move(r, -1)} disabled={pos === 0 || !!q || filter !== 'all'} className="grid h-11 place-items-center rounded-xl bg-white/5 disabled:opacity-30 sm:w-11" aria-label="Move up"><ArrowUp className="h-4 w-4" /></button>
-                  <button onClick={() => move(r, 1)} disabled={pos === rows.length - 1 || !!q || filter !== 'all'} className="grid h-11 place-items-center rounded-xl bg-white/5 disabled:opacity-30 sm:w-11" aria-label="Move down"><ArrowDown className="h-4 w-4" /></button>
-                  <button onClick={() => togglePublish(r)} className="grid h-11 place-items-center rounded-xl bg-white/5 sm:w-11" aria-label={r.is_published ? 'Unpublish' : 'Publish'}>{r.is_published ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4 text-lime" />}</button>
-                  <button onClick={() => { setIsNew(false); setEditing(structuredClone(r)); }} className="grid h-11 place-items-center rounded-xl bg-white/5 sm:w-11" aria-label="Edit"><Pencil className="h-4 w-4" /></button>
-                  <button onClick={() => remove(r)} className="grid h-11 place-items-center rounded-xl bg-red-500/10 text-red-300 sm:w-11" aria-label="Delete"><Trash2 className="h-4 w-4" /></button>
+                  <button onClick={() => move(r, -1)} disabled={pos === 0 || !!q || filter !== 'all'} className="grid h-11 place-items-center rounded-xl bg-white/5 disabled:opacity-30 sm:w-11" aria-label={t('Move up')}><ArrowUp className="h-4 w-4" /></button>
+                  <button onClick={() => move(r, 1)} disabled={pos === rows.length - 1 || !!q || filter !== 'all'} className="grid h-11 place-items-center rounded-xl bg-white/5 disabled:opacity-30 sm:w-11" aria-label={t('Move down')}><ArrowDown className="h-4 w-4" /></button>
+                  <button onClick={() => togglePublish(r)} className="grid h-11 place-items-center rounded-xl bg-white/5 sm:w-11" aria-label={t(r.is_published ? 'Unpublish' : 'Publish')}>{r.is_published ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4 text-lime" />}</button>
+                  <button onClick={() => { setIsNew(false); setEditing(structuredClone(r)); }} className="grid h-11 place-items-center rounded-xl bg-white/5 sm:w-11" aria-label={t('Edit')}><Pencil className="h-4 w-4" /></button>
+                  <button onClick={() => remove(r)} className="grid h-11 place-items-center rounded-xl bg-red-500/10 text-red-300 sm:w-11" aria-label={t('Delete')}><Trash2 className="h-4 w-4" /></button>
                 </div>
               </motion.li>
             );
           })}
-          {!shown.length && <li className="card p-10 text-center text-sm text-soft">Nothing here yet.</li>}
+          {!shown.length && <li className="card p-10 text-center text-sm text-soft">{t('Nothing here yet.')}</li>}
         </ul>
       )}
 
-      <Sheet open={!!editing} title={isNew ? `New — ${cfg.label}` : `Edit — ${en(editing?.[cfg.titleKey]) || cfg.label}`} onClose={closeEditor}
-        footer={<div className="grid grid-cols-2 gap-3"><button onClick={closeEditor} className="btn-ghost">Cancel</button><button onClick={save} disabled={saving} className="btn-lime">{saving && <Loader2 className="h-4 w-4 animate-spin" />}Save</button></div>}>
+      <Sheet open={!!editing} title={isNew ? t('New — {label}', { label: t(cfg.label) }) : t('Edit — {label}', { label: en(editing?.[cfg.titleKey]) || t(cfg.label) })} onClose={closeEditor}
+        footer={<div className="grid grid-cols-2 gap-3"><button onClick={closeEditor} className="btn-ghost">{t('Cancel')}</button><button onClick={save} disabled={saving} className="btn-lime">{saving && <Loader2 className="h-4 w-4 animate-spin" />}{t('Save')}</button></div>}>
         {editing && (
           <div className="space-y-5">
             {cfg.fields.map((f) => (
