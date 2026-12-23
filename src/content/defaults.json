@@ -1,0 +1,1008 @@
+{
+ "settings": {
+  "general": {
+   "name": {
+    "en": "AMINE BEN NACEUR",
+    "ar": "أمين بن ناصر"
+   },
+   "title": {
+    "en": "Physical Trainer | Personal Trainer | Fitness Coach",
+    "ar": "مدرّب إعداد بدني | مدرّب شخصي | مدرّب لياقة بدنية"
+   }
+  },
+  "hero": {
+   "eyebrow": {
+    "en": "Train Smarter. Move Stronger. Perform Better.",
+    "ar": "تدرّب بذكاء. تحرّك بقوة. تألّق في أدائك."
+   },
+   "line1": {
+    "en": "BUILD STRENGTH.",
+    "ar": "ابنِ قوّتك."
+   },
+   "line2": {
+    "en": "UNLOCK PERFORMANCE.",
+    "ar": "أطلق أداءك."
+   },
+   "line3": {
+    "en": "BECOME YOUR BEST.",
+    "ar": "كن أفضل نسخة من نفسك."
+   },
+   "intro": {
+    "en": "Certified Physical Trainer, Personal Trainer and Fitness Coach with 3 years of experience in athletic preparation and personalized coaching.",
+    "ar": "مدرّب إعداد بدني ومدرّب شخصي ومدرّب لياقة بدنية معتمد، بخبرة 3 سنوات في الإعداد البدني للرياضيين والتدريب الشخصي المخصّص."
+   },
+   "badge": {
+    "en": "EQF LEVEL 4 CERTIFIED — EUROPEACTIVE / EREPS RECOGNIZED",
+    "ar": "معتمد بالمستوى الرابع EQF — معترف به من EuropeActive / EREPS"
+   },
+   "location": {
+    "en": "Tunis, Tunisia",
+    "ar": "تونس العاصمة، تونس"
+   },
+   "opportunity_visible": true,
+   "opportunity": {
+    "en": "Open to career opportunities in Oman & the GCC",
+    "ar": "منفتح على الفرص المهنية في سلطنة عُمان ودول الخليج"
+   },
+   "image_url": "https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?auto=format&fit=crop&q=75",
+   "image_alt": {
+    "en": "Athlete performing a dumbbell curl in a dark premium gym (illustrative image)",
+    "ar": "رياضي يؤدي تمرين الدمبل في صالة رياضية (صورة توضيحية)"
+   }
+  },
+  "stats": {
+   "s1_value": "3",
+   "s1_suffix": {
+    "en": "Years",
+    "ar": "سنوات"
+   },
+   "s1_label": {
+    "en": "Professional experience",
+    "ar": "من الخبرة المهنية"
+   },
+   "s2_value": "EQF 4",
+   "s2_suffix": {
+    "en": "",
+    "ar": ""
+   },
+   "s2_label": {
+    "en": "Certified Personal Trainer",
+    "ar": "مدرّب شخصي معتمد"
+   },
+   "s3_value": "2023",
+   "s3_suffix": {
+    "en": "– Now",
+    "ar": "– الآن"
+   },
+   "s3_label": {
+    "en": "Professional journey",
+    "ar": "المسيرة المهنية"
+   },
+   "s4_value": "4",
+   "s4_suffix": {
+    "en": "Languages",
+    "ar": "لغات"
+   },
+   "s4_label": {
+    "en": "Arabic · French · English · Italian",
+    "ar": "العربية · الفرنسية · الإنجليزية · الإيطالية"
+   }
+  },
+  "about": {
+   "eyebrow": {
+    "en": "About Amine",
+    "ar": "عن أمين"
+   },
+   "title": {
+    "en": "BEYOND TRAINING. BUILT FOR PERFORMANCE.",
+    "ar": "أبعد من التدريب. مصمَّم للأداء."
+   },
+   "bio": {
+    "en": "Physical Trainer and Personal Trainer, certified EQF Level 4 and recognized by EuropeActive, with 3 years of experience in athletic preparation and private coaching.\n\nExperienced in designing structured, science-based training programs focused on improving strength, speed, endurance and body composition while reducing injury risk.\n\nPassionate about motivating people, building lasting healthy habits and delivering measurable progress in individual and team training environments.",
+    "ar": "مدرّب إعداد بدني ومدرّب شخصي معتمد بالمستوى الرابع من الإطار الأوروبي للمؤهلات (EQF) ومعترف به من EuropeActive، بخبرة 3 سنوات في الإعداد البدني للرياضيين والتدريب الخاص.\n\nخبرة في تصميم برامج تدريبية منظّمة قائمة على أسس علمية، تركّز على تطوير القوة والسرعة والتحمّل وتحسين تركيب الجسم مع الحدّ من خطر الإصابات.\n\nشغوف بتحفيز الأشخاص وبناء عادات صحية دائمة وتحقيق تقدّم ملموس وقابل للقياس، سواء في التدريب الفردي أو الجماعي."
+   },
+   "highlights": {
+    "en": [
+     "Science-based training",
+     "Athletic preparation",
+     "Personalized coaching",
+     "Performance development",
+     "Injury prevention",
+     "Client motivation"
+    ],
+    "ar": [
+     "تدريب قائم على أسس علمية",
+     "الإعداد البدني للرياضيين",
+     "تدريب شخصي مخصّص",
+     "تطوير الأداء",
+     "الوقاية من الإصابات",
+     "تحفيز المتدرّبين"
+    ]
+   },
+   "image_url": "https://images.unsplash.com/photo-1581009137042-c552e485697a?auto=format&fit=crop&q=75",
+   "image_alt": {
+    "en": "Athlete training with suspension straps (illustrative image)",
+    "ar": "رياضي يتدرّب بأحزمة التعليق (صورة توضيحية)"
+   }
+  },
+  "gallery": {
+   "note": {
+    "en": "Illustrative training imagery — Amine’s own session photos will replace these.",
+    "ar": "صور تدريبية توضيحية — سيتم استبدالها بصور حصص أمين الخاصة."
+   }
+  },
+  "contact": {
+   "eyebrow": {
+    "en": "Get in touch",
+    "ar": "تواصل معي"
+   },
+   "headline": {
+    "en": "LET'S BUILD YOUR NEXT LEVEL.",
+    "ar": "لنصنع معاً مستواك القادم."
+   },
+   "subheadline": {
+    "en": "Available for personal training, athletic preparation and coaching roles. Reach out by phone, email, WhatsApp or the form.",
+    "ar": "متاح للتدريب الشخصي والإعداد البدني والوظائف التدريبية. تواصل عبر الهاتف أو البريد الإلكتروني أو واتساب أو النموذج."
+   },
+   "phone": "+216 92 982 663",
+   "whatsapp": "21692982663",
+   "email": "aminebennaceur8b1@gmail.com",
+   "location": {
+    "en": "Tunis, Tunisia",
+    "ar": "تونس العاصمة، تونس"
+   },
+   "background_url": "https://images.unsplash.com/photo-1778828494354-9b717d36dc99?auto=format&fit=crop&q=75"
+  },
+  "seo": {
+   "title": {
+    "en": "Amine Ben Naceur — Personal Trainer, Physical Trainer & Fitness Coach",
+    "ar": "أمين بن ناصر — مدرّب شخصي ومدرّب إعداد بدني ومدرّب لياقة بدنية"
+   },
+   "description": {
+    "en": "EQF Level 4 certified Personal Trainer and Physical Trainer (EuropeActive / EREPS) with 3 years of experience in strength & conditioning, athletic preparation and personal training. Based in Tunis, open to opportunities in Oman and the GCC.",
+    "ar": "مدرّب شخصي ومدرّب إعداد بدني معتمد بالمستوى الرابع EQF (EuropeActive / EREPS) بخبرة 3 سنوات في القوة والتكييف البدني والإعداد البدني والتدريب الشخصي. مقيم في تونس ومنفتح على الفرص في سلطنة عُمان ودول الخليج."
+   },
+   "keywords": {
+    "en": "Personal Trainer, Physical Trainer, Fitness Coach, Athletic Performance Coach, Strength and Conditioning, Sports Physical Preparation, Personal Trainer Oman",
+    "ar": "مدرب شخصي, مدرب إعداد بدني, مدرب لياقة بدنية, القوة والتكييف البدني, الإعداد البدني, مدرب شخصي عمان"
+   },
+   "og_image": "https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?auto=format&fit=crop&q=75&w=1200&h=630",
+   "canonical": "https://ivar-portfilio.netlify.app/"
+  }
+ },
+ "services": [
+  {
+   "icon": "UserCheck",
+   "image_url": "https://images.unsplash.com/photo-1648542036561-e1d66a5ae2b1?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Personal Training",
+    "ar": "التدريب الشخصي"
+   },
+   "description": {
+    "en": "One-to-one coaching built around your goals, level and schedule.",
+    "ar": "تدريب فردي مصمَّم حول أهدافك ومستواك وجدولك."
+   },
+   "bullets": {
+    "en": [
+     "One-to-one coaching",
+     "Personalized training plans",
+     "Goal-oriented coaching"
+    ],
+    "ar": [
+     "تدريب فردي",
+     "خطط تدريب مخصّصة",
+     "تدريب موجَّه نحو الأهداف"
+    ]
+   }
+  },
+  {
+   "icon": "Medal",
+   "image_url": "https://images.unsplash.com/photo-1461897104016-0b3b00cc81ee?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Athletic & Physical Preparation",
+    "ar": "الإعداد البدني والرياضي"
+   },
+   "description": {
+    "en": "Structured physical preparation for athletes across the full season.",
+    "ar": "إعداد بدني منظّم للرياضيين على امتداد الموسم كاملاً."
+   },
+   "bullets": {
+    "en": [
+     "Athletic conditioning",
+     "Pre-season preparation",
+     "In-season and off-season planning"
+    ],
+    "ar": [
+     "التأهيل البدني الرياضي",
+     "الإعداد لما قبل الموسم",
+     "التخطيط خلال الموسم وخارجه"
+    ]
+   }
+  },
+  {
+   "icon": "Dumbbell",
+   "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Strength & Conditioning",
+    "ar": "القوة والتكييف البدني"
+   },
+   "description": {
+    "en": "Build strength and power on a solid, progressive foundation.",
+    "ar": "بناء القوة والقدرة الانفجارية على أساس متين وتدريجي."
+   },
+   "bullets": {
+    "en": [
+     "Strength development",
+     "Power training",
+     "Structured physical preparation"
+    ],
+    "ar": [
+     "تطوير القوة",
+     "تدريب القدرة الانفجارية",
+     "إعداد بدني منظّم"
+    ]
+   }
+  },
+  {
+   "icon": "Zap",
+   "image_url": "https://images.unsplash.com/photo-1601646721773-8a73c6739bcf?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Speed, Agility & Plyometrics",
+    "ar": "السرعة والرشاقة والتمارين البليومترية"
+   },
+   "description": {
+    "en": "Faster, sharper, more explosive — assessed and progressed.",
+    "ar": "أسرع وأكثر رشاقة وانفجارية — مع تقييم وتطوّر مستمر."
+   },
+   "bullets": {
+    "en": [
+     "Speed development",
+     "Agility work",
+     "Sprint and jump assessments"
+    ],
+    "ar": [
+     "تطوير السرعة",
+     "تمارين الرشاقة",
+     "اختبارات العدو والقفز"
+    ]
+   }
+  },
+  {
+   "icon": "HeartPulse",
+   "image_url": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Endurance & Functional Training",
+    "ar": "التحمّل والتدريب الوظيفي"
+   },
+   "description": {
+    "en": "Conditioning that carries over to sport and daily life.",
+    "ar": "لياقة تنعكس على الأداء الرياضي والحياة اليومية."
+   },
+   "bullets": {
+    "en": [
+     "Cardio",
+     "HIIT",
+     "Functional training",
+     "Circuit training"
+    ],
+    "ar": [
+     "تمارين الكارديو",
+     "التدريب المتقطّع عالي الشدة (HIIT)",
+     "التدريب الوظيفي",
+     "التدريب الدائري"
+    ]
+   }
+  },
+  {
+   "icon": "Flame",
+   "image_url": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Body Recomposition",
+    "ar": "إعادة تشكيل الجسم"
+   },
+   "description": {
+    "en": "Programs for fat loss, muscle gain and overall fitness.",
+    "ar": "برامج لخسارة الدهون وبناء العضلات واللياقة العامة."
+   },
+   "bullets": {
+    "en": [
+     "Fat-loss training",
+     "Muscle-gain programs",
+     "Toning",
+     "General fitness"
+    ],
+    "ar": [
+     "تدريب لخسارة الدهون",
+     "برامج بناء العضلات",
+     "شدّ الجسم",
+     "اللياقة العامة"
+    ]
+   }
+  },
+  {
+   "icon": "Move",
+   "image_url": "https://images.unsplash.com/photo-1562771379-eafdca7a02f8?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Mobility & Injury Prevention",
+    "ar": "المرونة والوقاية من الإصابات"
+   },
+   "description": {
+    "en": "Move better and stay available to train.",
+    "ar": "تحرّك بشكل أفضل وحافظ على جاهزيتك للتدريب."
+   },
+   "bullets": {
+    "en": [
+     "Mobility sessions",
+     "Warm-up routines",
+     "Recovery routines",
+     "Core stability",
+     "Return-to-play reconditioning"
+    ],
+    "ar": [
+     "جلسات المرونة الحركية",
+     "روتين الإحماء",
+     "روتين الاستشفاء",
+     "ثبات الجذع",
+     "إعادة التأهيل البدني للعودة إلى اللعب"
+    ]
+   }
+  },
+  {
+   "icon": "Apple",
+   "image_url": "https://images.unsplash.com/photo-1600026453194-11ae289732b8?auto=format&fit=crop&q=75",
+   "title": {
+    "en": "Nutrition & Lifestyle Guidance",
+    "ar": "إرشادات التغذية ونمط الحياة"
+   },
+   "description": {
+    "en": "Basic guidance that supports your training — not a medical or dietetic service.",
+    "ar": "إرشادات أساسية تدعم تدريبك — وليست خدمة طبية أو تغذية علاجية."
+   },
+   "bullets": {
+    "en": [
+     "Basic nutrition guidance",
+     "Healthy lifestyle habits",
+     "Training consistency"
+    ],
+    "ar": [
+     "إرشادات تغذية أساسية",
+     "عادات حياة صحية",
+     "الانتظام في التدريب"
+    ]
+   }
+  }
+ ],
+ "experiences": [
+  {
+   "role": {
+    "en": "Personal Trainer & Fitness Coach",
+    "ar": "مدرّب شخصي ومدرّب لياقة بدنية"
+   },
+   "company": "Body Forme",
+   "location": {
+    "en": "Bab El Fellah, Tunis",
+    "ar": "باب الفلّة، تونس"
+   },
+   "start_label": "2025",
+   "end_label": {
+    "en": "Present",
+    "ar": "حتى الآن"
+   },
+   "is_current": true,
+   "responsibilities": {
+    "en": [
+     "Deliver one-to-one private coaching sessions tailored to fat loss, muscle gain, toning and general fitness goals.",
+     "Conduct initial assessments including body measurements, posture, mobility and fitness level.",
+     "Track client progress through regular check-ins.",
+     "Design personalized training plans combining strength, cardio, HIIT and functional training.",
+     "Provide basic nutrition and lifestyle guidance.",
+     "Develop strong client relationships through motivation, follow-up and professional communication."
+    ],
+    "ar": [
+     "تقديم حصص تدريب خاصة فردية مصمّمة حسب أهداف كل متدرّب: خسارة الدهون، بناء العضلات، شدّ الجسم واللياقة العامة.",
+     "إجراء تقييمات أولية تشمل قياسات الجسم والقوام والمرونة الحركية ومستوى اللياقة.",
+     "متابعة تقدّم المتدرّبين من خلال جلسات تقييم منتظمة.",
+     "تصميم خطط تدريب مخصّصة تجمع بين القوة والكارديو وتمارين HIIT والتدريب الوظيفي.",
+     "تقديم إرشادات أساسية حول التغذية ونمط الحياة.",
+     "بناء علاقات قوية مع المتدرّبين من خلال التحفيز والمتابعة والتواصل المهني."
+    ]
+   }
+  },
+  {
+   "role": {
+    "en": "Physical Trainer (Préparateur Physique)",
+    "ar": "مُعِدّ بدني (Préparateur Physique)"
+   },
+   "company": "Sporting Side ASS",
+   "location": {
+    "en": "Tunis",
+    "ar": "تونس"
+   },
+   "start_label": "2023",
+   "end_label": {
+    "en": "2025",
+    "ar": "2025"
+   },
+   "is_current": false,
+   "responsibilities": {
+    "en": [
+     "Plan and deliver physical preparation for athletes across pre-season, in-season and off-season periods.",
+     "Build periodized programs for strength, power, speed, agility and endurance.",
+     "Conduct sprint, jump and agility assessments.",
+     "Lead warm-up, injury-prevention and recovery routines.",
+     "Use stretching, mobility and core stability exercises.",
+     "Coordinate with coaching and medical staff on individual reconditioning plans.",
+     "Align physical preparation with tactical objectives."
+    ],
+    "ar": [
+     "تخطيط وتنفيذ الإعداد البدني للرياضيين خلال فترات ما قبل الموسم وأثناءه وخارجه.",
+     "بناء برامج تدريب دورية لتطوير القوة والقدرة الانفجارية والسرعة والرشاقة والتحمّل.",
+     "إجراء اختبارات العدو والقفز والرشاقة.",
+     "قيادة روتين الإحماء والوقاية من الإصابات والاستشفاء.",
+     "توظيف تمارين الإطالة والمرونة الحركية وثبات الجذع.",
+     "التنسيق مع الطاقم الفني والطبي بشأن خطط إعادة التأهيل الفردية.",
+     "مواءمة الإعداد البدني مع الأهداف التكتيكية."
+    ]
+   }
+  }
+ ],
+ "certifications": [
+  {
+   "category": "fitness",
+   "title": {
+    "en": "Certified Personal Trainer — EQF Level 4",
+    "ar": "مدرّب شخصي معتمد — المستوى الرابع EQF"
+   },
+   "issuer": {
+    "en": "Classic Fitness Academy",
+    "ar": "Classic Fitness Academy"
+   },
+   "recognition": {
+    "en": "EuropeActive / EREPS recognized",
+    "ar": "معترف به من EuropeActive / EREPS"
+   },
+   "date_label": {
+    "en": "July 2025",
+    "ar": "يوليو 2025"
+   },
+   "certificate_no": "CFA/CPT/10933",
+   "details": {
+    "en": "",
+    "ar": ""
+   }
+  },
+  {
+   "category": "fitness",
+   "title": {
+    "en": "Sports Coaching (Coaching Sportif) — 9-month diploma",
+    "ar": "دبلوم التدريب الرياضي (Coaching Sportif) — 9 أشهر"
+   },
+   "issuer": {
+    "en": "Institut de Formation Afro-Tunisien (IFAT)",
+    "ar": "المعهد الأفرو-تونسي للتكوين (IFAT)"
+   },
+   "recognition": {
+    "en": "",
+    "ar": ""
+   },
+   "date_label": {
+    "en": "2025",
+    "ar": "2025"
+   },
+   "certificate_no": "",
+   "details": {
+    "en": "Includes a 2-month internship · Mention: Assez Bien",
+    "ar": "يتضمّن تربّصاً لمدة شهرين · الملاحظة: حسن (Assez Bien)"
+   }
+  },
+  {
+   "category": "fitness",
+   "title": {
+    "en": "Fitness Coach · Functional Trainer · Floor Coach",
+    "ar": "مدرّب لياقة · مدرّب تدريب وظيفي · مدرّب قاعة"
+   },
+   "issuer": {
+    "en": "IFAT",
+    "ar": "IFAT"
+   },
+   "recognition": {
+    "en": "",
+    "ar": ""
+   },
+   "date_label": {
+    "en": "August 2025",
+    "ar": "أغسطس 2025"
+   },
+   "certificate_no": "",
+   "details": {
+    "en": "7-month training programs with final exams",
+    "ar": "برامج تكوينية لمدة 7 أشهر مع امتحانات نهائية"
+   }
+  },
+  {
+   "category": "fitness",
+   "title": {
+    "en": "Circuit Training — Cross, AMRAP, EMOM",
+    "ar": "التدريب الدائري — Cross وAMRAP وEMOM"
+   },
+   "issuer": {
+    "en": "IFAT",
+    "ar": "IFAT"
+   },
+   "recognition": {
+    "en": "",
+    "ar": ""
+   },
+   "date_label": {
+    "en": "August 2025",
+    "ar": "أغسطس 2025"
+   },
+   "certificate_no": "",
+   "details": {
+    "en": "",
+    "ar": ""
+   }
+  },
+  {
+   "category": "fitness",
+   "title": {
+    "en": "Certified Personal Trainer (CPT)",
+    "ar": "مدرّب شخصي معتمد (CPT)"
+   },
+   "issuer": {
+    "en": "FitDash-NZ Academy of Sports Science",
+    "ar": "FitDash-NZ Academy of Sports Science"
+   },
+   "recognition": {
+    "en": "",
+    "ar": ""
+   },
+   "date_label": {
+    "en": "December 2022",
+    "ar": "ديسمبر 2022"
+   },
+   "certificate_no": "000010209",
+   "details": {
+    "en": "",
+    "ar": ""
+   }
+  },
+  {
+   "category": "fitness",
+   "title": {
+    "en": "Certified Fitness Gym Instructor",
+    "ar": "مدرّب قاعة لياقة بدنية معتمد"
+   },
+   "issuer": {
+    "en": "FitDash-NZ Academy of Sports Science",
+    "ar": "FitDash-NZ Academy of Sports Science"
+   },
+   "recognition": {
+    "en": "",
+    "ar": ""
+   },
+   "date_label": {
+    "en": "December 2022",
+    "ar": "ديسمبر 2022"
+   },
+   "certificate_no": "000020139",
+   "details": {
+    "en": "",
+    "ar": ""
+   }
+  },
+  {
+   "category": "additional",
+   "title": {
+    "en": "Italian Language Certificate — Level A2",
+    "ar": "شهادة اللغة الإيطالية — المستوى A2"
+   },
+   "issuer": {
+    "en": "Società Dante Alighieri, Comitato di Tunisi",
+    "ar": "Società Dante Alighieri، لجنة تونس"
+   },
+   "recognition": {
+    "en": "",
+    "ar": ""
+   },
+   "date_label": {
+    "en": "2024",
+    "ar": "2024"
+   },
+   "certificate_no": "",
+   "details": {
+    "en": "",
+    "ar": ""
+   }
+  }
+ ],
+ "skills": [
+  {
+   "category": "preparation",
+   "name": {
+    "en": "Athletic & Physical Preparation",
+    "ar": "الإعداد البدني والرياضي"
+   }
+  },
+  {
+   "category": "preparation",
+   "name": {
+    "en": "Strength & Conditioning",
+    "ar": "القوة والتكييف البدني"
+   }
+  },
+  {
+   "category": "preparation",
+   "name": {
+    "en": "Personalized Training Programs",
+    "ar": "برامج تدريب مخصّصة"
+   }
+  },
+  {
+   "category": "preparation",
+   "name": {
+    "en": "Periodization & Season Planning",
+    "ar": "التخطيط الدوري وتخطيط الموسم"
+   }
+  },
+  {
+   "category": "preparation",
+   "name": {
+    "en": "Fitness Testing & Assessment",
+    "ar": "اختبارات وتقييم اللياقة"
+   }
+  },
+  {
+   "category": "performance",
+   "name": {
+    "en": "Speed, Agility & Plyometrics",
+    "ar": "السرعة والرشاقة والتمارين البليومترية"
+   }
+  },
+  {
+   "category": "performance",
+   "name": {
+    "en": "Endurance & HIIT",
+    "ar": "التحمّل وتمارين HIIT"
+   }
+  },
+  {
+   "category": "performance",
+   "name": {
+    "en": "Functional Training",
+    "ar": "التدريب الوظيفي"
+   }
+  },
+  {
+   "category": "performance",
+   "name": {
+    "en": "Exercise Technique",
+    "ar": "تقنية أداء التمارين"
+   }
+  },
+  {
+   "category": "health",
+   "name": {
+    "en": "Weight Loss & Body Recomposition",
+    "ar": "خسارة الوزن وإعادة تشكيل الجسم"
+   }
+  },
+  {
+   "category": "health",
+   "name": {
+    "en": "Injury Prevention & Mobility",
+    "ar": "الوقاية من الإصابات والمرونة الحركية"
+   }
+  },
+  {
+   "category": "health",
+   "name": {
+    "en": "Return-to-Play Reconditioning",
+    "ar": "إعادة التأهيل للعودة إلى اللعب"
+   }
+  },
+  {
+   "category": "health",
+   "name": {
+    "en": "Nutrition & Lifestyle Guidance",
+    "ar": "إرشادات التغذية ونمط الحياة"
+   }
+  },
+  {
+   "category": "health",
+   "name": {
+    "en": "First Aid Awareness",
+    "ar": "الوعي بالإسعافات الأولية"
+   }
+  }
+ ],
+ "personal_skills": [
+  {
+   "icon": "Flame",
+   "name": {
+    "en": "Motivation & Client Coaching",
+    "ar": "التحفيز ومرافقة المتدرّبين"
+   }
+  },
+  {
+   "icon": "MessageCircle",
+   "name": {
+    "en": "Professional Communication",
+    "ar": "التواصل المهني"
+   }
+  },
+  {
+   "icon": "Handshake",
+   "name": {
+    "en": "Customer Service & Client Relations",
+    "ar": "خدمة العملاء والعلاقات معهم"
+   }
+  },
+  {
+   "icon": "Users",
+   "name": {
+    "en": "Teamwork & Collaboration",
+    "ar": "العمل الجماعي والتعاون"
+   }
+  },
+  {
+   "icon": "ShieldCheck",
+   "name": {
+    "en": "Conflict Handling & Courtesy",
+    "ar": "إدارة الخلافات واللباقة"
+   }
+  },
+  {
+   "icon": "Lightbulb",
+   "name": {
+    "en": "Problem Solving & Adaptability",
+    "ar": "حلّ المشكلات والقدرة على التكيّف"
+   }
+  },
+  {
+   "icon": "CalendarCheck",
+   "name": {
+    "en": "Organization & Scheduling",
+    "ar": "التنظيم والجدولة"
+   }
+  },
+  {
+   "icon": "Clock",
+   "name": {
+    "en": "Time Management",
+    "ar": "إدارة الوقت"
+   }
+  },
+  {
+   "icon": "Gauge",
+   "name": {
+    "en": "Working Under Pressure",
+    "ar": "العمل تحت الضغط"
+   }
+  },
+  {
+   "icon": "Globe",
+   "name": {
+    "en": "Multicultural Environments",
+    "ar": "العمل في بيئات متعددة الثقافات"
+   }
+  }
+ ],
+ "languages": [
+  {
+   "native_name": "العربية",
+   "name": {
+    "en": "Arabic",
+    "ar": "العربية"
+   },
+   "level": {
+    "en": "Native",
+    "ar": "اللغة الأم"
+   }
+  },
+  {
+   "native_name": "Français",
+   "name": {
+    "en": "French",
+    "ar": "الفرنسية"
+   },
+   "level": {
+    "en": "Fluent",
+    "ar": "بطلاقة"
+   }
+  },
+  {
+   "native_name": "English",
+   "name": {
+    "en": "English",
+    "ar": "الإنجليزية"
+   },
+   "level": {
+    "en": "Fluent",
+    "ar": "بطلاقة"
+   }
+  },
+  {
+   "native_name": "Italiano",
+   "name": {
+    "en": "Italian",
+    "ar": "الإيطالية"
+   },
+   "level": {
+    "en": "Intermediate (A2)",
+    "ar": "متوسط (A2)"
+   }
+  }
+ ],
+ "gallery_items": [
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1648542036561-e1d66a5ae2b1?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "coaching",
+   "caption": {
+    "en": "Coach correcting squat technique",
+    "ar": "مدرّب يصحّح تقنية القرفصاء"
+   },
+   "alt": {
+    "en": "Coach correcting squat technique (illustrative image)",
+    "ar": "مدرّب يصحّح تقنية القرفصاء (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "strength",
+   "caption": {
+    "en": "Barbell strength session",
+    "ar": "حصة قوة بالبار"
+   },
+   "alt": {
+    "en": "Barbell strength session (illustrative image)",
+    "ar": "حصة قوة بالبار (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "functional",
+   "caption": {
+    "en": "Battle-rope conditioning",
+    "ar": "تكييف بدني بالحبال"
+   },
+   "alt": {
+    "en": "Battle-rope conditioning (illustrative image)",
+    "ar": "تكييف بدني بالحبال (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1461897104016-0b3b00cc81ee?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "athletic",
+   "caption": {
+    "en": "Sprint start drills",
+    "ar": "تمارين انطلاق العدو"
+   },
+   "alt": {
+    "en": "Sprint start drills (illustrative image)",
+    "ar": "تمارين انطلاق العدو (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "coaching",
+   "caption": {
+    "en": "One-to-one coached push-ups",
+    "ar": "تمارين ضغط بإشراف فردي"
+   },
+   "alt": {
+    "en": "One-to-one coached push-ups (illustrative image)",
+    "ar": "تمارين ضغط بإشراف فردي (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "functional",
+   "caption": {
+    "en": "Kettlebell functional work",
+    "ar": "تدريب وظيفي بالكيتل بل"
+   },
+   "alt": {
+    "en": "Kettlebell functional work (illustrative image)",
+    "ar": "تدريب وظيفي بالكيتل بل (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1601646721773-8a73c6739bcf?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "performance",
+   "caption": {
+    "en": "Agility ladder footwork",
+    "ar": "تمارين خفة القدمين على سلم الرشاقة"
+   },
+   "alt": {
+    "en": "Agility ladder footwork (illustrative image)",
+    "ar": "تمارين خفة القدمين على سلم الرشاقة (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "strength",
+   "caption": {
+    "en": "Heavy deadlift setup",
+    "ar": "وضعية الرفعة الميتة"
+   },
+   "alt": {
+    "en": "Heavy deadlift setup (illustrative image)",
+    "ar": "وضعية الرفعة الميتة (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1738523686534-7055df5858d6?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "coaching",
+   "caption": {
+    "en": "Guided machine training",
+    "ar": "تدريب موجَّه على الأجهزة"
+   },
+   "alt": {
+    "en": "Guided machine training (illustrative image)",
+    "ar": "تدريب موجَّه على الأجهزة (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1562771379-eafdca7a02f8?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "athletic",
+   "caption": {
+    "en": "Track-side mobility routine",
+    "ar": "روتين مرونة على المضمار"
+   },
+   "alt": {
+    "en": "Track-side mobility routine (illustrative image)",
+    "ar": "روتين مرونة على المضمار (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "training",
+   "caption": {
+    "en": "Overhead strength training",
+    "ar": "تدريب القوة فوق الرأس"
+   },
+   "alt": {
+    "en": "Overhead strength training (illustrative image)",
+    "ar": "تدريب القوة فوق الرأس (صورة توضيحية)"
+   }
+  },
+  {
+   "media_type": "image",
+   "media_url": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&q=75",
+   "video_url": "",
+   "category": "performance",
+   "caption": {
+    "en": "Explosive barbell power work",
+    "ar": "تدريب القدرة الانفجارية بالبار"
+   },
+   "alt": {
+    "en": "Explosive barbell power work (illustrative image)",
+    "ar": "تدريب القدرة الانفجارية بالبار (صورة توضيحية)"
+   }
+  }
+ ],
+ "social_links": []
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.netlify
+*.log
+*.tsbuildinfo
+.claude
+.DS_Store
+# Personal source documents stay local
+Amine_Ben_Naceur_CV.*
