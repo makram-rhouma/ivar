@@ -2,7 +2,8 @@ import type { Session } from '@supabase/supabase-js';
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router';
-import { ArrowLeft, ExternalLink, Eye, LogOut, Menu, ShieldAlert, X } from 'lucide-react';
+import { ArrowLeft, ExternalLink, Eye, LogOut, Menu, ShieldAlert, UserCog, X } from 'lucide-react';
+import { ErrorBoundary } from '../../components/ErrorBoundary';
 import { LogoMark } from '../../components/Logo';
 import { supabase } from '../../lib/supabase';
 import Account from './Account';
@@ -83,7 +84,7 @@ function Shell({ email }: { email: string }) {
           </>
         )}
       </AnimatePresence>
-      <div className="min-w-0">
+      <div className="flex min-h-screen min-w-0 flex-col">
         <header className="sticky top-0 z-30 flex items-center gap-3 border-b border-white/8 bg-ink/85 px-4 py-3 backdrop-blur-xl sm:px-6" style={{ paddingTop: 'calc(0.75rem + env(safe-area-inset-top))' }}>
           <button onClick={() => setOpen(true)} className="grid h-11 w-11 place-items-center rounded-xl bg-white/5 lg:hidden" aria-label="Open menu"><Menu className="h-5 w-5" /></button>
           <LogoMark className="h-7 w-7 text-white lg:hidden" />
@@ -93,7 +94,8 @@ function Shell({ email }: { email: string }) {
             <Link to="/admin/account" className="grid h-9 w-9 place-items-center rounded-full bg-lime font-display text-sm font-bold text-ink" aria-label="Account">{email[0]?.toUpperCase()}</Link>
           </div>
         </header>
-        <main className="mx-auto max-w-6xl p-4 pb-16 sm:p-6 lg:p-8">
+        <main className="mx-auto w-full max-w-6xl flex-1 p-4 pb-10 sm:p-6 lg:p-8">
+          <ErrorBoundary inline key={loc.pathname}>
           <Routes>
             <Route index element={<Overview />} />
             <Route path="settings/:slug" element={<SettingsEditor />} />
@@ -102,7 +104,24 @@ function Shell({ email }: { email: string }) {
             <Route path="account" element={<Account />} />
             <Route path="*" element={<p className="text-soft">Not found.</p>} />
           </Routes>
+          </ErrorBoundary>
         </main>
+        <footer className="border-t border-white/8 bg-navy/40" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+          <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+            <div className="flex items-center gap-3">
+              <LogoMark className="h-8 w-8 text-white" />
+              <div className="leading-tight">
+                <p className="font-display text-sm font-bold">Amine Ben Naceur</p>
+                <p className="text-xs text-soft">Portfolio CMS · © {new Date().getFullYear()}</p>
+              </div>
+            </div>
+            <nav aria-label="Admin footer" className="grid grid-cols-3 gap-2 text-xs sm:flex sm:gap-1">
+              <a href="/" target="_blank" className="flex min-h-11 items-center justify-center gap-1.5 rounded-xl bg-white/5 px-3 text-soft hover:text-lime"><ExternalLink className="h-3.5 w-3.5" />Website</a>
+              <a href="/?preview=1" target="_blank" className="flex min-h-11 items-center justify-center gap-1.5 rounded-xl bg-white/5 px-3 text-soft hover:text-lime"><Eye className="h-3.5 w-3.5" />Preview</a>
+              <Link to="/admin/account" className="flex min-h-11 items-center justify-center gap-1.5 rounded-xl bg-white/5 px-3 text-soft hover:text-lime"><UserCog className="h-3.5 w-3.5" />Account</Link>
+            </nav>
+          </div>
+        </footer>
       </div>
     </div>
   );

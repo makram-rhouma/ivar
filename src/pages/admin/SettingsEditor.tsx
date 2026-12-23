@@ -32,7 +32,8 @@ export default function SettingsEditor() {
   }, [page, toast]);
 
   if (!page) return <p className="text-soft">Unknown settings page.</p>;
-  if (!values) return <div className="grid place-items-center py-20"><Loader2 className="h-6 w-6 animate-spin text-lime" /></div>;
+  // Switching settings pages reuses this component: wait until values belong to the new page.
+  if (!values || page.blocks.some((b) => !values[b.key])) return <div className="grid place-items-center py-20"><Loader2 className="h-6 w-6 animate-spin text-lime" /></div>;
 
   async function save() {
     const rows = [];
