@@ -29,7 +29,7 @@ const AR: Record<string, string> = {
   'Hero image': 'صورة الواجهة', 'Hero image alt text': 'النص البديل لصورة الواجهة', 'Small label': 'تسمية صغيرة',
   'Biography (blank line = new paragraph)': 'السيرة (سطر فارغ = فقرة جديدة)', 'Highlights (one per line)': 'أبرز النقاط (نقطة في كل سطر)',
   Image: 'الصورة', 'Image alt text': 'النص البديل للصورة', Headline: 'العنوان', 'Sub-headline': 'العنوان الفرعي', 'Phone (display)': 'الهاتف (للعرض)',
-  'WhatsApp number (international, digits only)': 'رقم واتساب (دولي، أرقام فقط)', 'e.g. 21692982663': 'مثال: 21692982663', Email: 'البريد الإلكتروني',
+  'WhatsApp number (international, digits only)': 'رقم واتساب (دولي، أرقام فقط)', 'e.g. 96895793354': 'مثال: 96895793354', Email: 'البريد الإلكتروني',
   'Section background image': 'صورة خلفية القسم', 'Page title': 'عنوان الصفحة', 'Meta description': 'الوصف التعريفي',
   'Keywords (comma separated)': 'الكلمات المفتاحية (مفصولة بفواصل)', 'Social sharing image (1200×630)': 'صورة المشاركة الاجتماعية (1200×630)',
   'Canonical URL': 'الرابط الأساسي (Canonical)', 'Published (visible on the public site)': 'منشور (ظاهر على الموقع العام)',

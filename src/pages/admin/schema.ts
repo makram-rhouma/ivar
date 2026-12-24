@@ -102,7 +102,7 @@ export const SETTINGS: SettingsPage[] = [
   ] }] },
   { slug: 'contact', label: 'Contact Information', icon: Phone, section: 'contact', blocks: [{ key: 'contact', fields: [
     i18n('eyebrow', 'Small label'), i18n('headline', 'Headline'), { key: 'subheadline', label: 'Sub-headline', type: 'i18n_textarea' },
-    { key: 'phone', label: 'Phone (display)', type: 'text' }, { key: 'whatsapp', label: 'WhatsApp number (international, digits only)', type: 'text', help: 'e.g. 21692982663' },
+    { key: 'phone', label: 'Phone (display)', type: 'text' }, { key: 'whatsapp', label: 'WhatsApp number (international, digits only)', type: 'text', help: 'e.g. 96895793354' },
     { key: 'email', label: 'Email', type: 'text' }, i18n('location', 'Location'), { key: 'background_url', label: 'Section background image', type: 'media', media: 'image' },
   ] }] },
   { slug: 'seo', label: 'SEO Settings', icon: Search, section: 'home', blocks: [{ key: 'seo', fields: [

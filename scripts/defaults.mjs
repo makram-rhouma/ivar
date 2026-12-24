@@ -65,9 +65,9 @@ export const defaults = {
         'Available for personal training, athletic preparation and coaching roles. Reach out by phone, email, WhatsApp or the form.',
         'متاح للتدريب الشخصي والإعداد البدني والوظائف التدريبية. تواصل عبر الهاتف أو البريد الإلكتروني أو واتساب أو النموذج.'
       ),
-      phone: '+216 92 982 663',
-      whatsapp: '21692982663',
-      email: 'aminebennaceur8b1@gmail.com',
+      phone: '+968 9579 3354',
+      whatsapp: '96895793354',
+      email: 'coachamine.bennaceur@gmail.com',
       location: t('Tunis, Tunisia', 'تونس العاصمة، تونس'),
       background_url: IMG.contactBg,
     },
